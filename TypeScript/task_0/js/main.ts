@@ -21,16 +21,16 @@ const student2: Student = {
 
 const studentsList: Student[] = [student1, student2];
 
-const table = document.createElement('table');
-const tbody = document.createElement('tbody');
+const table: HTMLTableElement = document.createElement('table');
+const tbody: HTMLTableSectionElement = document.createElement('tbody');
 
 studentsList.forEach((student: Student) => {
-  const row = document.createElement('tr');
+  const row: HTMLTableRowElement = document.createElement('tr');
 
-  const firstNameCell = document.createElement('td');
+  const firstNameCell: HTMLTableCellElement = document.createElement('td');
   firstNameCell.textContent = student.firstName;
 
-  const locationCell = document.createElement('td');
+  const locationCell: HTMLTableCellElement = document.createElement('td');
   locationCell.textContent = student.location;
 
   row.appendChild(firstNameCell);
