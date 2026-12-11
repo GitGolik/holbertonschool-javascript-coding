@@ -21,7 +21,7 @@ interface StudentClassInterface {
 }
 
 interface StudentConstructor {
-  new (firstName: string, lastName: string): StudentClassInterface;
+  new(firstName: string, lastName: string): StudentClassInterface;
 }
 
 const teacher3: Teacher = {
