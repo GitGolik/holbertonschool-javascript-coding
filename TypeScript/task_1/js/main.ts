@@ -53,7 +53,8 @@ const printTeacher: printTeacherFunction = (
 
 console.log(printTeacher('John', 'Doe'));
 
-class StudentClass implements StudentClassInterface {
+const StudentClass: StudentConstructor = class StudentClass
+  implements StudentClassInterface {
   firstName: string;
   lastName: string;
 
@@ -69,7 +70,7 @@ class StudentClass implements StudentClassInterface {
   displayName(): string {
     return this.firstName;
   }
-}
+};
 
 const student: StudentClassInterface = new StudentClass('John', 'Doe');
 
