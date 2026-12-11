@@ -51,9 +51,7 @@ function isDirector(
   return employee instanceof Director;
 }
 
-function executeWork(
-  employee: DirectorInterface | TeacherInterface
-): string {
+function executeWork(employee: DirectorInterface | TeacherInterface): string {
   if (isDirector(employee)) {
     return employee.workDirectorTasks();
   }
